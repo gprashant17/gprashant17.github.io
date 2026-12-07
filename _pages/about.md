@@ -42,7 +42,7 @@ I was a software engineering PhD intern this summer at Google working in the Clo
 Outside of academics, I enjoy playing the flute, chess, snowboarding, traveling, and cooking. I have organized multiple social activites and outings in my lab. Check out some cool photos here: [https://chandar-lab.github.io/photos/](https://chandar-lab.github.io/photos/)! I am always open to discussing research and potential collaborations. Please feel free to reach out 😁!
 
 # Publications
-- **Govindarajan, Prashant**, Kishalay Das, and Sarath Chandar. **CrysTune: Crystal Generation via Fine-Tuning of Large Language Models on Wyckoff Representations.** ICML 2026 AI for Science Workshop.
+- **Govindarajan, Prashant**, Kishalay Das, and Sarath Chandar. **CrysTune: Crystal Generation via Fine-Tuning of Large Language Models on Wyckoff Representations.** [ICML 2026 AI for Science Workshop](https://icml.cc/virtual/2022/workshop/13450). Under review at a conference.
 - **Govindarajan, Prashant\***, Davide Baldelli\*, Jay Pathak, Quentin Fournier, and Sarath Chandar. 2026. **CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design.** Transactions on Machine Learning Research. 
 - **Govindarajan, Prashant**, Mathieu Reymond, Antoine Clavaud, Mariano Phielipp, Santiago Miret, and Sarath Chandar. **CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning.** In AI for Accelerated Materials Design-ICLR 2025.
 - **Govindarajan, Prashant**, Santiago Miret, Jarrid Rector-Brooks, Mariano Phielipp, Janarthanan Rajendran, and Sarath Chandar. **Learning Conditional Policies for Crystal Design Using Offline Reinforcement Learning.** Digital Discovery (2024).
@@ -53,6 +53,7 @@ Outside of academics, I enjoy playing the flute, chess, snowboarding, traveling,
 
 
 # News
+- <span style="color:red"> June 2026</span> [CrysTune](https://icml.cc/virtual/2022/workshop/13450) (crystal generation by fine-tuning LLMs on Wyckoff representations) accepted at the [ICML 2026 AI for Science workshop](https://ai4sciencecommunity.github.io/icml26.html). 
 - <span style="color:red"> May 2026</span> Started as a PhD intern at Google (Bangalore)!
 - <span style="color:red"> April 2026</span> Received the FRQNT scholarship for doctoral students 
 - <span style="color:red"> January 2026</span> [CADmium](https://openreview.net/forum?id=lExqWvQht8) is now published in TMLR! 
@@ -84,6 +85,10 @@ Outside of academics, I enjoy playing the flute, chess, snowboarding, traveling,
 
 
 # Projects
+
+## Teaching LLMs crystal symmetry for materials generation
+CrysTune fine-tunes LLMs on a Wyckoff string representation of crystals, with auxiliary tasks that teach the model the symmetry rules the representation relies on. The resulting policy is further fine-tuned with GRPO using stability, uniqueness, novelty, and diversity rewards, yielding more stable candidates than CIF-style string representations.
+<img src="/images/crystune.png" width="400" height="200" style="display: block; margin: 0 auto;">
 
 ## Fine-tuning LLMs for automating Computer-aided Designing
 With Ansys, we developed CADmium, a new open-source dataset consisting of natural language descriptions for 170k+ 3D CAD objects. We propose a novel LLM fine-tuning workflow with code LLMs, and augment existing evaluation schemes with new metrics. 
