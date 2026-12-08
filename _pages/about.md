@@ -12,13 +12,13 @@ redirect_from:
 
 {% include research-question.html %}
 
-Answering it means working at the intersection of three areas:
+To answer this, I mainly worked at the intersection of three areas:
 
 - **LLM post-training & agents**: Supervised and RL fine-tuning, exploration during RL fine-tuning, and agentic workflows for technical domains.
 - **Reinforcement learning**: Offline and online RL for sequential design problems with expensive, noisy simulators.
 - **AI for science**: Materials discovery and computer-aided design, with first-principles and symmetry built into the loop.
 
-I primarily worked on materials discovery and computer-aided design. In collaboration with [Intel](https://www.intel.com/content/www/us/en/research/overview.html), I developed offline and online reinforcement learning methods for crystalline material design using first-principles. My recent work on crystal generation investigates post-training LLMs with a symmetry-based representation using reinforcement learning. With [Ansys](https://www.ansys.com/), I fine-tuned LLMs to automate Computer-Aided Design (CAD).
+In collaboration with [Intel](https://www.intel.com/content/www/us/en/research/overview.html), I developed offline and online reinforcement learning methods for crystalline material design using first-principles. My recent work on crystal generation investigates post-training LLMs with a symmetry-based representation using reinforcement learning. With [Ansys](https://www.ansys.com/), I fine-tuned LLMs to automate Computer-Aided Design (CAD).
 
 My research is supported by [FRQNT](https://frq.gouv.qc.ca/en/program/doctoral-research-scholarship-2026-2027-b2-regular-component-and-re-entering-research-component/), and previously by the [PBEEE](https://frq.gouv.qc.ca/en/program/frqnt-merit-scholarship-program-for-foreign-students-pbeee-2024-2025/) scholarship for international students. I co-organize the [AI Mat](https://ai-mat-rg.github.io/) (AI for Materials) reading group at Mila. I was a software engineering PhD intern this summer at Google, working in the Cloud team. I was previously a dual degree student at the [Indian Institute of Technology Madras](https://www.iitm.ac.in/), where I worked under [Balaraman Ravindran](http://www.cse.iitm.ac.in/~ravi/) and [Karthik Raman](https://home.iitm.ac.in/kraman/lab/karthik/) on target-specific drug design.
 
