@@ -1,0 +1,14 @@
+{% comment %} One publication row. Expects `pub` (an entry of _data/publications.yml). {% endcomment %}
+{% assign me = site.author.name %}
+{% assign me_b = "<b>" | append: me | append: "</b>" %}
+{% assign n = site.data.scholar.papers[pub.key] %}
+<div class="pub" data-tags="{{ pub.tags | join: ' ' }}">
+{% if pub.thumb %}<img class="thumb" src="/images/thumbs/{{ pub.thumb }}.jpg" alt="" loading="lazy">{% else %}<div class="ph">{{ pub.year }}</div>{% endif %}
+<div>
+<h3><a href="{% if pub.links.size > 0 %}{{ pub.links[0].url }}{% else %}#{{ pub.key }}{% endif %}">{{ pub.title }}</a></h3>
+<p class="au">{{ pub.authors | replace: me, me_b }}</p>
+<p class="ve">{{ pub.venue }}{% if pub.note %} · <em>{{ pub.note }}</em>{% endif %}</p>
+<div class="row">{% for t in pub.tags %}<span class="chip chip-{{ t }}">{{ site.data.tags[t] }}</span>{% endfor %}{% if n %}<span class="cite"><b>{{ n }}</b> citation{% if n != 1 %}s{% endif %}</span>{% endif %}<span class="btns">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}<button type="button" data-bib="bib-{{ pub.key }}">Bib</button></span></div>
+<pre class="bib" id="bib-{{ pub.key }}">{{ pub.bibtex | strip | escape }}</pre>
+</div>
+</div>

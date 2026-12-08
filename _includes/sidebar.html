@@ -1,25 +1,22 @@
-{% include base_path %}
-
-{% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
-  {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
-  {% if page.sidebar %}
-    {% for s in page.sidebar %}
-      {% if s.image %}
-        <img src=
-        {% if s.image contains "://" %}
-          "{{ s.image }}"
-        {% else %}
-          "{{ s.image | prepend: "/images/" | prepend: base_path }}"
-        {% endif %}
-        alt="{% if s.image_alt %}{{ s.image_alt }}{% endif %}">
-      {% endif %}
-      {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
-      {% if s.text %}{{ s.text | markdownify }}{% endif %}
-    {% endfor %}
-    {% if page.sidebar.nav %}
-      {% include nav_list nav=page.sidebar.nav %}
-    {% endif %}
-  {% endif %}
-  </div>
-{% endif %}
+{% assign a = site.author %}
+<aside>
+<img src="/images/profile.jpg" alt="{{ a.name }}" width="200" height="200">
+<h1><a href="/">{{ a.name }}</a></h1>
+<p class="role">{{ a.role }}</p>
+<p class="loc">{{ a.location }}</p>
+<ul class="snav" id="snav">
+<li><a href="/#about"{% if page.url == "/" %} class="on"{% endif %}>About</a></li>
+<li><a href="/#publications"{% if page.url == "/publications/" %} class="on"{% endif %}>Publications</a></li>
+<li><a href="/#projects">Projects</a></li>
+<li><a href="/#news">News</a></li>
+<li><a href="/#timeline">Education &amp; Experience</a></li>
+</ul>
+<ul class="links">
+<li><a href="{{ a.googlescholar }}"><i class="fa-solid fa-graduation-cap"></i>Google Scholar</a></li>
+<li><a href="https://github.com/{{ a.github }}"><i class="fa-brands fa-github"></i>GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/{{ a.linkedin }}"><i class="fa-brands fa-linkedin-in"></i>LinkedIn</a></li>
+<li><a href="https://x.com/{{ a.twitter }}"><i class="fa-brands fa-x-twitter"></i>X</a></li>
+<li><a class="cv" href="/cv/"><i class="fa-solid fa-file-lines"></i>CV</a></li>
+</ul>
+<div class="email"><span class="lbl"><i class="fa-solid fa-envelope"></i>Email</span><button id="cp" type="button">copy</button><span id="em">{{ a.email }}</span></div>
+</aside>

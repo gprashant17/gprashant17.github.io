@@ -1,0 +1,41 @@
+# Shown as cards in the Projects section, in this order. img = file in images/thumbs/
+- title: Teaching LLMs crystal symmetry for materials generation
+  img: crystune
+  tags: [llm, rl, sci]
+  blurb: CrysTune fine-tunes LLMs on a canonical Wyckoff string representation with auxiliary symmetry tasks, then applies GRPO with stability, uniqueness, novelty, and diversity rewards.
+- title: Fine-tuning LLMs for automating computer-aided design
+  img: cadmium
+  tags: [llm, sci]
+  blurb: "With Ansys, built CADmium: 170k+ natural-language descriptions of 3D CAD objects, a code-LLM fine-tuning workflow, and new evaluation metrics."
+- title: Reinforcement learning for crystal structure design
+  img: crystalgym
+  tags: [rl, sci]
+  blurb: Offline and online RL policies that design crystals sequentially against first-principles rewards, and CrystalGym, a benchmark for the task.
+- title: Graph generative models for binding-site-specific molecules
+  img: thesisproj
+  tags: [sci]
+  blurb: A deep graph generative model producing ligand molecules that bind a given receptor site. Master's thesis at IIT Madras.
+- title: Geometry-aware score-based models for crystals
+  img: gcdvae
+  tags: [sci]
+  blurb: Two ways to inject crystal symmetry as an inductive bias into a generative model for crystal structure design.
+- title: Visual representations for RL navigation
+  img: simclr
+  tags: [rl]
+  blurb: Contrastive (SimCLR) and VAE encoders for visual inputs in navigation tasks trained with RL.
+- title: Drug response and gene expression in AML cells
+  img: aml
+  tags: [sci]
+  blurb: Computational methods to find drug-gene correlations and molecules that induce leukemic cell maturation.
+- title: Transformers that generate molecules from gene expression
+  img: transformer
+  tags: [sci]
+  blurb: An attention-based model for de novo generation of drug-like molecules matching a target transcriptomic profile. Poster at ISMB 2022.
+- title: Deep generative models for single-cell data
+  img: vae
+  tags: [sci]
+  blurb: Evaluated variational autoencoders and related methods for single-cell gene expression analysis.
+- title: Parallel tensor decomposition
+  img: cp
+  tags: []
+  blurb: CPU and GPU parallelization of canonical polyadic decomposition with OpenMP and OpenACC.

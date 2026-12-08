@@ -1,12 +1,12 @@
 ---
-layout: archive
-title: "CV"
+layout: default
+title: CV
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
-
-<iframe src="/cv/CV___Prashant (9).pdf" width="100%" height="800px" style="border: none;"></iframe>
-
-<p><a href="/cv/CV___Prashant (9).pdf" target="_blank">Open CV in new tab</a></p>
+<section id="cv">
+<p class="lab">Curriculum vitae</p>
+<h2>CV <small><a href="/cv/CV___Prashant%20(9).pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a></small></h2>
+<iframe class="cvframe" src="/cv/CV___Prashant%20(9).pdf" title="CV of Prashant Govindarajan"></iframe>
+</section>

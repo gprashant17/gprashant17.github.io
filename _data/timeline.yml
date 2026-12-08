@@ -1,0 +1,10 @@
+# Education and Experience, newest first. `detail` may contain HTML.
+- when: "2026"
+  what: PhD intern, Google Cloud
+  detail: Software engineering, Bangalore
+- when: "2022 – 2027"
+  what: PhD, Mila & Polytechnique Montréal
+  detail: "Advisor: Sarath Chandar. <b>Awards:</b> FRQNT doctoral scholarship, PBEEE merit scholarship."
+- when: "2017 – 2022"
+  what: Dual degree, IIT Madras
+  detail: "Biological Sciences and Data Science. Thesis on binding-site-specific molecule generation. <b>Awards:</b> Khorana Scholar (2020), INSPIRE scholarship."

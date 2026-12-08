@@ -1,0 +1,59 @@
+# Newest first. `text` may contain HTML links.
+- date: Jun 2026
+  text: 'CrysTune accepted at the <a href="https://ai4sciencecommunity.github.io/icml26.html">ICML 2026 AI for Science workshop</a>.'
+- date: May 2026
+  text: Started as a PhD intern at Google (Bangalore).
+- date: Apr 2026
+  text: 'Received the <a href="https://frq.gouv.qc.ca/en/program/doctoral-research-scholarship-2026-2027-b2-regular-component-and-re-entering-research-component/">FRQNT doctoral research scholarship</a>.'
+- date: Jan 2026
+  text: '<a href="https://openreview.net/forum?id=lExqWvQht8">CADmium</a> published in TMLR.'
+- date: Dec 2025
+  text: Presented at the NeurIPS 2025 AI for Science workshop in San Diego.
+- date: Oct 2025
+  text: 'Attended <a href="https://colmweb.org/">COLM 2025</a>.'
+- date: Aug 2025
+  text: 'Teaching assistant for <a href="https://chandar-lab.github.io/INF8245AE/">INF8245AE</a>, Machine Learning.'
+- date: Jul 2025
+  text: 'Released the <a href="https://arxiv.org/abs/2507.09792">CADmium</a> paper and dataset.'
+- date: Jun 2025
+  text: 'Selected for the FRQNT <a href="https://frq.gouv.qc.ca/en/program/frqnt-merit-scholarship-program-for-foreign-students-pbeee-2024-2025/">PBEEE</a> merit scholarship for international students.'
+- date: Apr 2025
+  text: '<a href="https://www.arxiv.org/abs/2509.23156">CrystalGym</a> selected for a spotlight at AI4Mat, ICLR 2025.'
+- date: Dec 2024
+  text: '<a href="https://openreview.net/forum?id=MO5bMbUD27">Crystal Design Amidst Noisy DFT Signals</a> accepted at AI4Mat, NeurIPS 2024.'
+- date: Jul 2024
+  text: '<a href="https://openreview.net/forum?id=AmNVqwrrNS">Band gap-directed crystal generation</a> accepted at AI4Mat, Vienna.'
+- date: May 2024
+  text: 'Won first place in the pitch competition at the <a href="https://sciencepreneurship.ch/summer-school-2024">EPFL Sciencepreneurship Summer School</a>.'
+- date: Apr 2024
+  text: Passed the qualifying exam. PhD candidate now.
+- date: Mar 2024
+  text: 'Co-organized <a href="https://portal.ml4dd.com/moml-2024">MoML 2024</a>.'
+- date: Jan 2024
+  text: '<a href="https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00024b">Offline RL for crystal design</a> accepted in the Digital Discovery AI4Mat special issue.'
+- date: Dec 2023
+  text: Poster at the AI4Mat workshop, NeurIPS 2023, New Orleans.
+- date: Nov 2023
+  text: 'Volunteer, <a href="https://chandar-lab.github.io/grad-app-help/">Graduate Application Assistance Program</a> for underrepresented students in AI.'
+- date: Nov 2023
+  text: Poster at MoML 2023, MIT.
+- date: Aug 2023
+  text: 'Teaching assistant for <a href="https://chandar-lab.github.io/INF8250AE/">INF8250AE</a>, Reinforcement Learning.'
+- date: Mar 2023
+  text: '<a href="https://openreview.net/forum?id=qxuIaeDlemv">Behavioral Cloning for Crystal Design</a> accepted at ML4Materials, ICLR 2023.'
+- date: Feb 2023
+  text: 'Organizer of the <a href="https://www.moml2023.m2d2.io/">Molecular ML Conference</a> (MoML 2023).'
+- date: Aug 2022
+  text: 'Started the PhD at <a href="https://mila.quebec/en/">Mila</a> and <a href="https://www.polymtl.ca/">Polytechnique Montréal</a>, advised by Sarath Chandar.'
+- date: Jul 2022
+  text: Graduated from IIT Madras with a dual degree in Biological Sciences and Data Science.
+- date: Jun 2022
+  text: Defended the M.Tech thesis, "Graph generative models for binding site-specific molecule generation".
+- date: May 2022
+  text: 'Transformer-based molecule generation from gene expression accepted as a <a href="https://iscb.junolive.co/ismb2022/library/search/ismb2022_poster_751">poster</a> at MLCSB-COSI, <a href="https://www.iscb.org/ismb2022">ISMB 2022</a>.'
+- date: Apr 2022
+  text: 'Presented a <a href="https://drive.google.com/file/d/1hT4OqObeOM7Mnjyqb1X_9Ukfz6YapC4N/view">poster</a> on the thesis work at the RBCDSAI Annual Research Showcase.'
+- date: Apr 2022
+  text: Selected for an international travel bursary to attend Amii's AI Week 2022.
+- date: Jan 2020
+  text: 'Selected for the <a href="https://iusstf.org/khorana-program-for-scholars">Khorana Program for Scholars</a>.'

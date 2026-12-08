@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<div class="about" id="about">
+{{ content }}
+</div>
+<section id="publications">
+{% include publications-list.html %}
+</section>
+<section id="projects">
+<p class="lab">Projects</p>
+<h2>Selected projects</h2>
+<div class="grid">
+{% for p in site.data.projects %}<div class="card"><img src="/images/thumbs/{{ p.img }}.jpg" alt="" loading="lazy"><div><div class="row">{% for t in p.tags %}<span class="chip chip-{{ t }}">{{ site.data.tags[t] }}</span>{% endfor %}</div><h3>{{ p.title }}</h3><p>{{ p.blurb }}</p></div></div>
+{% endfor %}
+</div>
+</section>
+<section id="news">
+<p class="lab">News</p>
+<h2>Recent</h2>
+<div class="newsbox"><table>
+{% for n in site.data.news %}<tr><td>{{ n.date }}</td><td>{{ n.text }}</td></tr>
+{% endfor %}
+</table></div>
+</section>
+<section id="timeline">
+<p class="lab">Timeline</p>
+<h2>Education and Experience</h2>
+<ul class="tl">
+{% for t in site.data.timeline %}<li><time>{{ t.when }}</time><div><b>{{ t.what }}</b><span>{{ t.detail }}</span></div></li>
+{% endfor %}
+</ul>
+</section>

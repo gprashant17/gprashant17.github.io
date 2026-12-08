@@ -1,0 +1,5 @@
+{% assign sc = site.data.scholar %}
+<p class="lab">Publications</p>
+<h2>Papers <small><b>{{ sc.total }}</b> citations · h-index <b>{{ sc.h_index }}</b> · i10-index <b>{{ sc.i10_index }}</b> · <a href="{{ site.author.googlescholar }}">Google Scholar</a></small></h2>
+<div class="filters" id="filters"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="llm">LLMs</button><button type="button" data-f="rl">Reinforcement learning</button><button type="button" data-f="sci">AI for science</button></div>
+{% for pub in site.data.publications %}{% include publication.html pub=pub %}{% endfor %}

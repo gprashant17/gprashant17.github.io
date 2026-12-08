@@ -1,0 +1,139 @@
+# One entry per paper. Order here is the order on the site.
+# key: used for the BibTeX anchor and for the citation count in _data/scholar.yml
+# tags: llm | rl | sci  (names in _data/tags.yml)
+# thumb: file name (without extension) in images/thumbs/, or omit for a year placeholder
+
+- key: govindarajan2026crystune
+  title: "CrysTune: Crystal Generation via Fine-Tuning of Large Language Models on Wyckoff Representations"
+  authors: "Prashant Govindarajan, Kishalay Das, Sarath Chandar"
+  venue: "ICML 2026 AI for Science Workshop"
+  note: "Under review at a conference"
+  year: 2026
+  thumb: crystune
+  tags: [llm, rl, sci]
+  links:
+    - {label: Workshop, url: "https://icml.cc/virtual/2022/workshop/13450"}
+  bibtex: |
+    @inproceedings{govindarajan2026crystune,
+      title={CrysTune: Crystal Generation via Fine-Tuning of Large Language Models on Wyckoff Representations},
+      author={Govindarajan, Prashant and Das, Kishalay and Chandar, Sarath},
+      booktitle={ICML 2026 AI for Science Workshop},
+      year={2026}
+    }
+
+- key: govindarajan2026cadmium
+  title: "CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design"
+  authors: "Prashant Govindarajan*, Davide Baldelli*, Jay Pathak, Quentin Fournier, Sarath Chandar"
+  venue: "Transactions on Machine Learning Research"
+  year: 2026
+  thumb: cadmium
+  tags: [llm, sci]
+  links:
+    - {label: Paper, url: "https://openreview.net/forum?id=lExqWvQht8"}
+    - {label: arXiv, url: "https://arxiv.org/abs/2507.09792"}
+    - {label: Data, url: "https://huggingface.co/collections/chandar-lab/cadmium"}
+  bibtex: |
+    @article{govindarajan2026cadmium,
+      title={CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design},
+      author={Govindarajan, Prashant and Baldelli, Davide and Pathak, Jay and Fournier, Quentin and Chandar, Sarath},
+      journal={Transactions on Machine Learning Research},
+      year={2026}
+    }
+
+- key: woo2025benchmarking
+  title: "Benchmarking Machine Learning Potentials for Crystal Structure Relaxation"
+  authors: "Kowen Woo, Prashant Govindarajan, Sarath Chandar"
+  venue: "NeurIPS 2025 AI for Science Workshop"
+  year: 2025
+  tags: [sci]
+  links: []
+  bibtex: |
+    @inproceedings{woo2025benchmarking,
+      title={Benchmarking Machine Learning Potentials for Crystal Structure Relaxation},
+      author={Woo, Kowen and Govindarajan, Prashant and Chandar, Sarath},
+      booktitle={NeurIPS 2025 AI for Science Workshop},
+      year={2025}
+    }
+
+- key: govindarajan2025crystalgym
+  title: "CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning"
+  authors: "Prashant Govindarajan, Mathieu Reymond, Antoine Clavaud, Mariano Phielipp, Santiago Miret, Sarath Chandar"
+  venue: "AI4Mat Workshop, ICLR 2025"
+  note: "Spotlight"
+  year: 2025
+  thumb: crystalgym
+  tags: [rl, sci]
+  links:
+    - {label: arXiv, url: "https://www.arxiv.org/abs/2509.23156"}
+  bibtex: |
+    @inproceedings{govindarajan2025crystalgym,
+      title={CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning},
+      author={Govindarajan, Prashant and Reymond, Mathieu and Clavaud, Antoine and Phielipp, Mariano and Miret, Santiago and Chandar, Sarath},
+      booktitle={AI for Accelerated Materials Design (AI4Mat), ICLR 2025},
+      year={2025}
+    }
+
+- key: govindarajan2024noisy
+  title: "Crystal Design Amidst Noisy DFT Signals: A Reinforcement Learning Approach"
+  authors: "Prashant Govindarajan, Mathieu Reymond, Santiago Miret, Mariano Phielipp, Sarath Chandar"
+  venue: "AI4Mat Workshop, NeurIPS 2024"
+  year: 2024
+  tags: [rl, sci]
+  links:
+    - {label: Paper, url: "https://openreview.net/forum?id=MO5bMbUD27"}
+  bibtex: |
+    @inproceedings{govindarajan2024noisy,
+      title={Crystal Design Amidst Noisy DFT Signals: A Reinforcement Learning Approach},
+      author={Govindarajan, Prashant and Reymond, Mathieu and Miret, Santiago and Phielipp, Mariano and Chandar, Sarath},
+      booktitle={AI for Accelerated Materials Design (AI4Mat), NeurIPS 2024},
+      year={2024}
+    }
+
+- key: govindarajan2024bandgap
+  title: "A Reinforcement Learning Pipeline for Band Gap-directed Crystal Generation"
+  authors: "Prashant Govindarajan, Mathieu Reymond, Santiago Miret, Antoine Clavaud, Mariano Phielipp, Sarath Chandar"
+  venue: "AI4Mat Workshop, Vienna 2024"
+  year: 2024
+  tags: [rl, sci]
+  links:
+    - {label: Paper, url: "https://openreview.net/forum?id=AmNVqwrrNS"}
+  bibtex: |
+    @inproceedings{govindarajan2024bandgap,
+      title={A Reinforcement Learning Pipeline for Band Gap-directed Crystal Generation},
+      author={Govindarajan, Prashant and Reymond, Mathieu and Miret, Santiago and Clavaud, Antoine and Phielipp, Mariano and Chandar, Sarath},
+      booktitle={AI for Accelerated Materials Design (AI4Mat), Vienna 2024},
+      year={2024}
+    }
+
+- key: govindarajan2024learning
+  title: "Learning Conditional Policies for Crystal Design Using Offline Reinforcement Learning"
+  authors: "Prashant Govindarajan, Santiago Miret, Jarrid Rector-Brooks, Mariano Phielipp, Janarthanan Rajendran, Sarath Chandar"
+  venue: "Digital Discovery (RSC), 2024"
+  year: 2024
+  tags: [rl, sci]
+  links:
+    - {label: Paper, url: "https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00024b"}
+  bibtex: |
+    @article{govindarajan2024learning,
+      title={Learning Conditional Policies for Crystal Design Using Offline Reinforcement Learning},
+      author={Govindarajan, Prashant and Miret, Santiago and Rector-Brooks, Jarrid and Phielipp, Mariano and Rajendran, Janarthanan and Chandar, Sarath},
+      journal={Digital Discovery},
+      publisher={Royal Society of Chemistry},
+      year={2024}
+    }
+
+- key: govindarajan2023behavioral
+  title: "Behavioral Cloning for Crystal Design"
+  authors: "Prashant Govindarajan, Santiago Miret, Jarrid Rector-Brooks, Mariano Phielipp, Janarthanan Rajendran, Sarath Chandar"
+  venue: "ML4Materials Workshop, ICLR 2023"
+  year: 2023
+  tags: [rl, sci]
+  links:
+    - {label: Paper, url: "https://openreview.net/forum?id=qxuIaeDlemv"}
+  bibtex: |
+    @inproceedings{govindarajan2023behavioral,
+      title={Behavioral Cloning for Crystal Design},
+      author={Govindarajan, Prashant and Miret, Santiago and Rector-Brooks, Jarrid and Phielipp, Mariano and Rajendran, Janarthanan and Chandar, Sarath},
+      booktitle={ICLR 2023 Workshop on Machine Learning for Materials (ML4Materials)},
+      year={2023}
+    }
